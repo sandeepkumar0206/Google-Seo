@@ -1,0 +1,16 @@
+.seo-container {
+  display: flex;
+  gap: 40px;
+}
+
+.seo-block ul {
+  list-style: disc;
+  padding-left: 20px;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .seo-container {
+    flex-direction: column;
+  }
+}
